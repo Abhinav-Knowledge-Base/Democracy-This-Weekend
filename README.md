@@ -1,6 +1,6 @@
 # Democracy This Weekend
 
-A Sunday election show, and the public site that publishes its briefs.
+A Saturday and Sunday election show, and the public site that publishes its briefs.
 
 | Folder | What it is |
 | --- | --- |
@@ -17,4 +17,4 @@ npm run build
 npm run fortnight
 ```
 
-`npm start` serves the site at http://localhost:4200. `npm run build` writes a static site to `website/dist/democracy-this-week`.
+The site is published at https://abhinav-knowledge-base.github.io/Democracy-This-Weekend/

@@ -7,7 +7,7 @@ npm start
 npm run build
 ```
 
-`npm start` serves the site at http://localhost:4200. `npm run build` writes a static site to `dist/democracy-this-week`.
+The site is published at https://abhinav-knowledge-base.github.io/Democracy-This-Weekend/
 
 The pages read `public/data` and `public/content`. Countries, elections, and regime notes are kept here, in `public/data`. `public/content/manifest.json` lists the episode and structure files the site loads.
 
