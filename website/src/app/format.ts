@@ -157,6 +157,8 @@ export function parseEpisode(file: string, raw: string): Episode {
     published: requireString(data, 'published', file),
     kind: kind as EpisodeKind,
     dek: requireString(data, 'dek', file),
+    saturdayFocus: optionalString(data, 'saturdayFocus'),
+    sundayFocus: optionalString(data, 'sundayFocus'),
     electionIds: requireList(data, 'electionIds', file),
     structureSlug: requireString(data, 'structureSlug', file),
     sections: splitSections(body, file),
@@ -228,6 +230,12 @@ function parseFrontmatter(raw: string): { data: Record<string, string | string[]
 function requireString(data: Record<string, string | string[]>, key: string, file: string): string {
   const value = data[key];
   if (typeof value !== 'string' || !value.trim()) throw new Error(`${file} is missing ${key}`);
+  return value.trim();
+}
+
+function optionalString(data: Record<string, string | string[]>, key: string): string | undefined {
+  const value = data[key];
+  if (typeof value !== 'string' || !value.trim()) return undefined;
   return value.trim();
 }
 

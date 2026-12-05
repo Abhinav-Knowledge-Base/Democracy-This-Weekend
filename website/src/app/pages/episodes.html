@@ -1,8 +1,9 @@
 <p class="kicker">Episodes</p>
-<h1>The weekly brief</h1>
+<h1>Weekend briefs</h1>
 <p class="dek">
-  Each one has the same four parts, so it can be published or read aloud: Open, On the ballot, How this
-  government works, Watch next.
+  Each brief is cut from Saturday and Sunday: Open, The country, On the ballot, How this government
+  works, Parties, The politics of this vote, Watch next. Read Saturday’s machine first, then Sunday’s
+  ballot.
 </p>
 <ul class="rows archive">
   @for (episode of episodes(); track episode.slug) {
@@ -15,6 +16,16 @@
         </p>
         <h2><a [routerLink]="['/episodes', episode.slug]">{{ episode.title }}</a></h2>
         <p class="dek">{{ episode.dek }}</p>
+        @if (episode.saturdayFocus || episode.sundayFocus) {
+          <p class="twin-meta">
+            @if (episode.saturdayFocus) {
+              <span><strong>Sat</strong> {{ episode.saturdayFocus }}</span>
+            }
+            @if (episode.sundayFocus) {
+              <span><strong>Sun</strong> {{ episode.sundayFocus }}</span>
+            }
+          </p>
+        }
       </div>
     </li>
   }

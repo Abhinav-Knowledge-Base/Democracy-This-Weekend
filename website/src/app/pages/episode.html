@@ -3,6 +3,26 @@
     <p class="kicker">{{ weekLabel(episode.week) }}</p>
     <h1>{{ episode.title }}</h1>
     <p class="dek">{{ episode.dek }}</p>
+
+    @if (episode.saturdayFocus || episode.sundayFocus) {
+      <section class="twin-days twin-days-static" aria-label="Weekend framing">
+        @if (episode.saturdayFocus) {
+          <article class="day day-sat">
+            <p class="day-label">Saturday · Country</p>
+            <h2>How does this government get chosen?</h2>
+            <p>{{ episode.saturdayFocus }}</p>
+          </article>
+        }
+        @if (episode.sundayFocus) {
+          <article class="day day-sun">
+            <p class="day-label">Sunday · Ballot</p>
+            <h2>What is on this ballot?</h2>
+            <p>{{ episode.sundayFocus }}</p>
+          </article>
+        }
+      </section>
+    }
+
     <app-episode-body [sections]="episode.sections" />
     <section class="block" aria-labelledby="episode-elections">
       <h2 id="episode-elections">Elections in this brief</h2>

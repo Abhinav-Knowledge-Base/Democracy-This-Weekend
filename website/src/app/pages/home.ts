@@ -2,12 +2,21 @@ import { Component, computed, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { DeskService } from '../desk.service';
 import { ElectionRows } from '../election-rows';
-import { EpisodeBody } from '../episode-body';
-import { addDays, electionsInWindow, featuredEpisode, monthLabel, todayISO, toRows, upcomingEpisode, weekLabel } from '../format';
+import {
+  addDays,
+  electionsInWindow,
+  featuredEpisode,
+  monthLabel,
+  proseBlocks,
+  todayISO,
+  toRows,
+  upcomingEpisode,
+  weekLabel,
+} from '../format';
 
 @Component({
   selector: 'app-home',
-  imports: [RouterLink, ElectionRows, EpisodeBody],
+  imports: [RouterLink, ElectionRows],
   templateUrl: './home.html',
 })
 export class HomePage {
@@ -43,6 +52,25 @@ export class HomePage {
     const desk = this.desk.snapshot();
     if (!desk) return [];
     return desk.regimeEvents.filter((event) => event.date.slice(0, 7) === this.today.slice(0, 7));
+  });
+
+  readonly saturdayLine = computed(() => {
+    const episode = this.episode();
+    if (!episode) return 'When a brief publishes, Saturday answers how that government is chosen.';
+    return episode.saturdayFocus ?? episode.dek;
+  });
+
+  readonly sundayLine = computed(() => {
+    const episode = this.episode();
+    if (!episode) return 'Sunday names the office, the day, and what that ballot cannot change.';
+    return episode.sundayFocus ?? 'Open the brief for the ballot day, the offices, and the next 14 days.';
+  });
+
+  readonly openPreview = computed(() => {
+    const episode = this.episode();
+    const open = episode?.sections.find((section) => section.heading === 'Open');
+    if (!open?.body) return null;
+    return proseBlocks(open.body).slice(0, 2);
   });
 
   countryName(id: string): string {

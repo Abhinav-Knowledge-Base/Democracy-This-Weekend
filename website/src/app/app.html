@@ -1,16 +1,14 @@
 <header class="site-header">
   <div class="wrap header-inner">
-    <div class="dateline">
-      <p>A weekly election desk</p>
-      <p>{{ today }}</p>
-    </div>
     <p class="masthead"><a routerLink="/">Democracy This Weekend</a></p>
+    <p class="tagline">Saturday country · Sunday ballot</p>
     <nav class="nav desktop-nav no-print" aria-label="Sections">
       <ul>
         <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">This weekend</a></li>
+        <li><a routerLink="/desk" routerLinkActive="active">How it works</a></li>
         <li><a routerLink="/calendar" routerLinkActive="active">Calendar</a></li>
-        <li><a routerLink="/countries" routerLinkActive="active">Countries</a></li>
         <li><a routerLink="/episodes" routerLinkActive="active">Episodes</a></li>
+        <li><a routerLink="/countries" routerLinkActive="active">Countries</a></li>
       </ul>
     </nav>
   </div>
@@ -19,9 +17,12 @@
 <main class="wrap">
   @if (failed()) {
     <h1>The desk did not load.</h1>
-    <p class="dek">The election files could not be read. Start the app from the project root.</p>
+    <p class="dek">The election files could not be read. Refresh, or open the site from the published Pages URL.</p>
   } @else if (!ready()) {
-    <p class="dek">Loading the desk…</p>
+    <div class="loading-desk" role="status">
+      <p class="brand-mark">Democracy This Weekend</p>
+      <p class="dek">Opening the weekend desk…</p>
+    </div>
   } @else {
     <router-outlet />
   }
@@ -29,8 +30,11 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>A date on this desk means an election is scheduled or was held. It is not a judgment that the election was free and fair.</p>
-    <p class="signoff">Democracy This Weekend</p>
+    <p>
+      A date on this desk means an election is scheduled or was held. It is not a judgment that the
+      election was free and fair. The desk does not name a winner before a certified result.
+    </p>
+    <p class="signoff">Democracy This Weekend · Saturday country, Sunday ballot</p>
   </div>
 </footer>
 

@@ -43,6 +43,10 @@ The host does not predict a winner, a seat count, or a fairness score. India sta
 
 Saturday takes one mechanism: why a parliament can dismiss a government, why some presidents need a majority, why a chamber is elected in pieces, why a referendum does not choose a prime minister, or why “by the end of the year” is not a polling day. Sunday says out loud that nothing national is on the calendar, then names the next confirmed date. The same mechanism is not taught two weekends running.
 
+## What the site home teaches
+
+A stranger who opens the site should understand the show before reading the brief. The home page leads with two questions — Saturday country, Sunday ballot — then this weekend’s answers, then a short path through the brief. Episode frontmatter may include `saturdayFocus` and `sundayFocus` for those panes.
+
 ## What the site publishes
 
 The site brief is cut from both days, in this order:

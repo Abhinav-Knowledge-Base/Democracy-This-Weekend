@@ -1,16 +1,111 @@
 <div class="home">
-  <article>
-    <p class="kicker">This weekend</p>
+  <div class="home-main">
+    <section class="stage" aria-labelledby="stage-title">
+      <p class="brand-mark">Democracy This Weekend</p>
+      <h1 id="stage-title">Two days.<br />Two questions.</h1>
+      <p class="lede stage-lede">
+        A weekly election desk you can read or read aloud. Saturday teaches how a government is chosen.
+        Sunday names what is on the ballot — and what that ballot cannot change.
+      </p>
+    </section>
+
+    <section class="twin-days" aria-label="This weekend's two questions">
+      <article class="day day-sat">
+        <p class="day-label">Saturday · Country</p>
+        <h2>How does this government get chosen?</h2>
+        <p>{{ saturdayLine() }}</p>
+      </article>
+      <article class="day day-sun">
+        <p class="day-label">Sunday · Ballot</p>
+        <h2>What is on this ballot?</h2>
+        <p>{{ sundayLine() }}</p>
+      </article>
+    </section>
+
+    <section class="listen" aria-labelledby="listen-title">
+      <h2 id="listen-title">How to go through a weekend</h2>
+      <ol class="listen-steps">
+        <li>
+          <span class="step-num">1</span>
+          <div>
+            <strong>Read Saturday first</strong>
+            <p>Learn the machine: who governs, and how those people reach office.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <div>
+            <strong>Then read Sunday</strong>
+            <p>Name the office, the day, and the rule that finishes the count.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <div>
+            <strong>Keep the calendar nearby</strong>
+            <p>Every dated ballot in the next 14 days sits on the same desk.</p>
+          </div>
+        </li>
+      </ol>
+      <p class="stack-link"><a routerLink="/desk">Full guide to the desk</a></p>
+    </section>
+
     @if (episode(); as episode) {
-      <p class="meta">{{ weekLabel(episode.week) }}</p>
-      <h1>{{ episode.title }}</h1>
-      <p class="dek">{{ episode.dek }}</p>
-      <app-episode-body [sections]="episode.sections" />
+      <section class="brief-teaser" aria-labelledby="brief-title">
+        <p class="kicker">This weekend’s brief</p>
+        <p class="meta">{{ weekLabel(episode.week) }}</p>
+        <h2 id="brief-title">{{ episode.title }}</h2>
+        <p class="dek">{{ episode.dek }}</p>
+        @if (openPreview(); as preview) {
+          <div class="prose lead">
+            @for (block of preview; track $index) {
+              @if (block.list) {
+                <ul>
+                  @for (item of block.parts; track $index) {
+                    <li>
+                      @for (part of item; track $index) {
+                        @if (part.href) {
+                          <a [href]="part.href">{{ part.text }}</a>
+                        } @else if (part.bold) {
+                          <strong>{{ part.text }}</strong>
+                        } @else {
+                          {{ part.text }}
+                        }
+                      }
+                    </li>
+                  }
+                </ul>
+              } @else {
+                <p>
+                  @for (part of block.parts[0]; track $index) {
+                    @if (part.href) {
+                      <a [href]="part.href">{{ part.text }}</a>
+                    } @else if (part.bold) {
+                      <strong>{{ part.text }}</strong>
+                    } @else {
+                      {{ part.text }}
+                    }
+                  }
+                </p>
+              }
+            }
+          </div>
+        }
+        <p class="cta-row">
+          <a class="btn-primary" [routerLink]="['/episodes', episode.slug]">Open the full brief</a>
+          @if (structure(); as structure) {
+            <a class="btn-ghost" [routerLink]="['/structures', structure.slug]">{{ structure.title }}</a>
+          }
+        </p>
+      </section>
     } @else {
-      <h1>No brief published for this week yet.</h1>
-      <p class="dek">The calendar is still live. A new episode becomes this page on its published date.</p>
+      <section class="brief-teaser">
+        <h2>No brief published for this week yet</h2>
+        <p class="dek">The calendar is still live. A new episode becomes this desk on its published date.</p>
+        <p class="cta-row"><a class="btn-ghost" routerLink="/calendar">Open the calendar</a></p>
+      </section>
     }
-  </article>
+  </div>
 
   <aside class="aside">
     <section aria-labelledby="next-14-days">
@@ -18,14 +113,6 @@
       <app-election-rows [rows]="fortnight()" [compact]="true" />
       <p class="stack-link"><a routerLink="/calendar">Full calendar</a></p>
     </section>
-
-    @if (structure(); as structure) {
-      <section class="card" aria-labelledby="structure-lesson">
-        <h2 id="structure-lesson" class="section-label">Structure lesson</h2>
-        <h3><a [routerLink]="['/structures', structure.slug]">{{ structure.title }}</a></h3>
-        <p>{{ structure.dek }}</p>
-      </section>
-    }
 
     <section aria-labelledby="regime-watch">
       <h2 id="regime-watch" class="section-label">Regime watch</h2>
@@ -53,5 +140,13 @@
         <p class="meta">{{ weekLabel(next.week) }}</p>
       </section>
     }
+
+    <section class="no-print" aria-labelledby="architecture-link">
+      <h2 id="architecture-link" class="section-label">Go deeper</h2>
+      <p class="quiet">
+        Country constitutions and dossiers live in
+        <a href="https://abhinav-sde.github.io/The-Architecture-of-Rule/" rel="noopener">The Architecture of Rule</a>.
+      </p>
+    </section>
   </aside>
 </div>

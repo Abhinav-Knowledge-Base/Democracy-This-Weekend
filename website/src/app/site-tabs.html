@@ -35,10 +35,11 @@
   <div class="site-index-block">
     <p class="site-index-label">Sections</p>
     <ul class="guide-index-list">
-      <li><a routerLink="/" (click)="close()"><span>This weekend</span><small>Saturday country, Sunday ballot</small></a></li>
+      <li><a routerLink="/" (click)="close()"><span>This weekend</span><small>Two days, two questions</small></a></li>
+      <li><a routerLink="/desk" (click)="close()"><span>How it works</span><small>Saturday country, Sunday ballot</small></a></li>
       <li><a routerLink="/calendar" (click)="close()"><span>Calendar</span><small>Dated elections</small></a></li>
-      <li><a routerLink="/countries" (click)="close()"><span>Countries</span><small>How government is chosen</small></a></li>
       <li><a routerLink="/episodes" (click)="close()"><span>Episodes</span><small>Weekend briefs</small></a></li>
+      <li><a routerLink="/countries" (click)="close()"><span>Countries</span><small>How government is chosen</small></a></li>
     </ul>
   </div>
 
@@ -96,13 +97,13 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1z" /></svg>
     <span>Weekend</span>
   </a>
+  <a routerLink="/desk" routerLinkActive="is-active" class="site-tab">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v2h16V7zm-7 7v8h2v-8zm5 0v8h2v-8zm5 0v8h2v-8zM4 20h16v1H4z" /></svg>
+    <span>Desk</span>
+  </a>
   <a routerLink="/calendar" routerLinkActive="is-active" class="site-tab">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h2v2h6V3h2v2h3v16H4V5h3zm-1 6v10h12V9z" /></svg>
     <span>Calendar</span>
-  </a>
-  <a routerLink="/countries" routerLinkActive="is-active" class="site-tab">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v6H4zm9 0h7v6h-7zM4 13h7v6H4zm9 0h7v6h-7z" /></svg>
-    <span>Countries</span>
   </a>
   <a routerLink="/episodes" routerLinkActive="is-active" class="site-tab">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v2H5zm0 7h14v2H5zm0 7h10v2H5z" /></svg>

@@ -1,7 +1,6 @@
 import { Component, inject, signal } from '@angular/core';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { DeskService } from './desk.service';
-import { formatWeekday, todayISO } from './format';
 import { SiteTabs } from './site-tabs';
 
 @Component({
@@ -13,7 +12,6 @@ export class App {
   private readonly desk = inject(DeskService);
   protected readonly ready = signal(false);
   protected readonly failed = signal(false);
-  protected readonly today = formatWeekday(todayISO());
 
   constructor() {
     void this.desk.load().then(

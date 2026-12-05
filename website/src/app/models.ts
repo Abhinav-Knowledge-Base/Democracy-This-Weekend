@@ -69,6 +69,8 @@ export interface Episode {
   published: string;
   kind: EpisodeKind;
   dek: string;
+  saturdayFocus?: string;
+  sundayFocus?: string;
   electionIds: string[];
   structureSlug: string;
   sections: Section[];

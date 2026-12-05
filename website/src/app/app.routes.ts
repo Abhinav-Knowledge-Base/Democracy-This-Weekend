@@ -2,6 +2,7 @@ import { Routes } from '@angular/router';
 import { CalendarPage } from './pages/calendar';
 import { CountriesPage } from './pages/countries';
 import { CountryPage } from './pages/country';
+import { DeskPage } from './pages/desk';
 import { EpisodePage } from './pages/episode';
 import { EpisodesPage } from './pages/episodes';
 import { HomePage } from './pages/home';
@@ -10,6 +11,7 @@ import { StructurePage } from './pages/structure';
 
 export const routes: Routes = [
   { path: '', component: HomePage, title: 'Democracy This Weekend' },
+  { path: 'desk', component: DeskPage, title: 'How the desk works · Democracy This Weekend' },
   { path: 'calendar', component: CalendarPage, title: 'Calendar · Democracy This Weekend' },
   { path: 'countries', component: CountriesPage, title: 'Countries · Democracy This Weekend' },
   { path: 'countries/:id', component: CountryPage },
