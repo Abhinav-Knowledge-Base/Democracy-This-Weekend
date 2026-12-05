@@ -8,18 +8,13 @@ Each weekend in `show/rundowns/` uses the same fields. The blank is [rundown-tem
 
 | Field | What goes in it |
 | --- | --- |
-| Weekend | The Saturday, then the Sunday air date. |
-| Runtime | 90 or 120. |
+| Weekend | The Saturday, then the Sunday. Both days air. |
 | Status | `archive plan` if the Sunday is already past 30 September 2026. `on the board` if it is still ahead. `conditional` if the show depends on a first-round rule. |
-| Cold open | Four to six sentences that can be spoken. Office, country, date. |
-| On the desk | The 14-day list. One line per election. |
-| The ballot | Who chooses, what they choose, the term, the winning rule. |
-| How this government works | One mechanism, then one comparison. |
-| The other chair | The second subject. India, the United States, or another country that week. |
-| What we will not say | The bans for this episode, written as lines the host reads. |
-| Watch next | The next Sunday, and the next confirmed date. |
-
-A 120-minute card adds **Third chair** and **The month ahead**.
+| Saturday | The country, how the government works, the parties, and the limit. |
+| Sunday | The day, the 14-day desk, the ballot, the politics of this vote, and watch next. |
+| The other chair | A second country that also votes this weekend, or one comparison. |
+| What we will not say | The bans for this weekend, written as lines the host reads. |
+| Watch next | The next weekend, the next confirmed date, and the Architecture of Rule episode. |
 
 ## Confidence, said on air
 
@@ -84,6 +79,6 @@ A coup, a restoration, a suspension, or a transition is a block only when the we
 
 ## From this book to the website
 
-The website brief is still the four headings in `episodes/_template.md`. A Sunday show that should also be the page on the site is cut down to those four headings after the broadcast, not the other way around. New episode files still have to be listed in the website repository's `public/content/manifest.json`. Copy `episodes` and `structures` into that site's `public/content` folder when the brief is ready to publish.
+The website brief uses the seven headings in `episodes/_template.md`: Open, The country, On the ballot, How this government works, Parties, The politics of this vote, Watch next. A weekend is cut down to those headings after Saturday and Sunday, not the other way around. Briefs already published with the older four headings stay valid. New episode files still have to be listed in the website repository's `public/content/manifest.json`. Copy `episodes` and `structures` into that site's `public/content` folder when the brief is ready to publish.
 
 This book is allowed to mention elections that are not yet rows in the website's `public/data/elections.json` — Serbia and Bulgaria in October 2026, the whole of the 2027 calendar — because it is the planning book. Moving a row onto the website is a separate edit, with the same source.

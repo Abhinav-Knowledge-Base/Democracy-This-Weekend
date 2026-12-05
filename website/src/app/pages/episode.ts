@@ -39,7 +39,7 @@ export class EpisodePage {
   constructor() {
     effect(() => {
       const episode = this.episode();
-      this.title.setTitle(episode ? `${episode.title} · Democracy This Week` : 'Episode · Democracy This Week');
+      this.title.setTitle(episode ? `${episode.title} · Democracy This Weekend` : 'Episode · Democracy This Weekend');
     });
   }
 }

@@ -1,4 +1,4 @@
-# Democracy This Week
+# Democracy This Weekend
 
 A Sunday election show, and the public site that publishes its briefs.
 

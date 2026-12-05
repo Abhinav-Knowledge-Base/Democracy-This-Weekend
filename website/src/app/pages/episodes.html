@@ -11,7 +11,7 @@
         <p class="when">
           {{ weekLabel(episode.week) }}
           @if (episode.published > today) { · Upcoming }
-          @if (episode.slug === current()?.slug) { · This week }
+          @if (episode.slug === current()?.slug) { · This weekend }
         </p>
         <h2><a [routerLink]="['/episodes', episode.slug]">{{ episode.title }}</a></h2>
         <p class="dek">{{ episode.dek }}</p>

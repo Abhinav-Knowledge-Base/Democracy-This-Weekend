@@ -1,4 +1,4 @@
-# Producing a week of Democracy This Week
+# Producing a weekend of Democracy This Weekend
 
 Each episode is the ballot lane plus one other lane, so a week stays one sitting.
 
@@ -19,7 +19,7 @@ Each episode is the ballot lane plus one other lane, so a week stays one sitting
 
 2. Copy [`episodes/_template.md`](../episodes/_template.md) to `episodes/YYYY-wWW-short-name.md`. The new file must not start with `_`. Add that filename to `episodes` in the website repository's `public/content/manifest.json`. A new structure essay is added to `structures` here, and to that same list.
 
-3. Fill the four headings, in order: Open, On the ballot, How this government works, Watch next. Those headings are the published article and the spoken script.
+3. Fill the seven headings, in order: Open, The country, On the ballot, How this government works, Parties, The politics of this vote, Watch next. Saturday supplies the country, the government, and the parties. Sunday supplies the ballot, the politics, and watch next. Briefs already published with the older four headings stay as they are.
 
 4. Point `electionIds` at rows in the website repository's `public/data/elections.json`, and `structureSlug` at an essay in `structures`.
 

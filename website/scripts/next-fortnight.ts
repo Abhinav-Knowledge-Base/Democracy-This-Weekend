@@ -32,7 +32,7 @@ const elections = JSON.parse(
 const byId = new Map(countries.map((country) => [country.id, country]));
 const rows = electionsInWindow(elections, from, to);
 
-console.log("Democracy This Week");
+console.log("Democracy This Weekend");
 console.log(`Elections from ${formatLong(from)} through ${formatLong(to)}`);
 console.log("");
 

@@ -1,4 +1,4 @@
-# Democracy This Week — the show
+# Democracy This Weekend — the show
 
 This folder is the writing for the weekly show. It is markdown only. It is not the website, and it is not what gets hosted.
 

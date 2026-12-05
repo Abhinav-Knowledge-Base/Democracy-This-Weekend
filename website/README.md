@@ -1,4 +1,4 @@
-# Democracy This Week
+# Democracy This Weekend
 
 This folder is the public site. It is what gets hosted.
 

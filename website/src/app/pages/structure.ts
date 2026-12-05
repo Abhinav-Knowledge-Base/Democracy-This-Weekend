@@ -27,7 +27,7 @@ export class StructurePage {
   constructor() {
     effect(() => {
       const structure = this.structure();
-      this.title.setTitle(structure ? `${structure.title} · Democracy This Week` : 'Structure · Democracy This Week');
+      this.title.setTitle(structure ? `${structure.title} · Democracy This Weekend` : 'Structure · Democracy This Weekend');
     });
   }
 }

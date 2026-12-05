@@ -39,7 +39,7 @@ export class CountryPage {
   constructor() {
     effect(() => {
       const country = this.country();
-      this.title.setTitle(country ? `${country.name} · Democracy This Week` : 'Country · Democracy This Week');
+      this.title.setTitle(country ? `${country.name} · Democracy This Weekend` : 'Country · Democracy This Weekend');
     });
   }
 }

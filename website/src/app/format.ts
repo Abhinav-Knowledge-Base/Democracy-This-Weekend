@@ -12,7 +12,16 @@ import type {
   Section,
 } from './models';
 
-const HEADINGS = ['Open', 'On the ballot', 'How this government works', 'Watch next'];
+const LEGACY_HEADINGS = ['Open', 'On the ballot', 'How this government works', 'Watch next'];
+const WEEKEND_HEADINGS = [
+  'Open',
+  'The country',
+  'On the ballot',
+  'How this government works',
+  'Parties',
+  'The politics of this vote',
+  'Watch next',
+];
 
 export function todayISO(now = new Date()): string {
   const month = String(now.getMonth() + 1).padStart(2, '0');
@@ -238,8 +247,10 @@ function splitSections(body: string, file: string): Section[] {
       body: newline === -1 ? '' : part.slice(newline + 1).trim(),
     };
   });
-  if (sections.map((section) => section.heading).join('|') !== HEADINGS.join('|')) {
-    throw new Error(`${file} must use the four episode headings in order`);
+  const found = sections.map((section) => section.heading).join('|');
+  const allowed = [LEGACY_HEADINGS.join('|'), WEEKEND_HEADINGS.join('|')];
+  if (!allowed.includes(found)) {
+    throw new Error(`${file} must use the weekend headings, or the older four, in order`);
   }
   return sections;
 }

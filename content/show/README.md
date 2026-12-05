@@ -1,12 +1,12 @@
-# Democracy This Week — the weekend show
+# Democracy This Weekend
 
-This folder is the production book for the **1–2 hour** weekend edition. It is separate from the website. The site publishes a short brief. This book is the prime-time show that brief can be read from.
+This folder is the production book. It is separate from the website. The site publishes a short brief. This book is the Saturday country episode and the Sunday ballot episode that brief is cut from.
 
-The show airs **Sunday evening**. The working weekend is the Saturday before that Sunday. A month has four or five of those weekends, and every one of them has a rundown.
+Both days air. A month has four or five weekends, and every one of them has a Saturday card and a Sunday card.
 
 | What you need | Where |
 | --- | --- |
-| How the hour is built, who sits at the desk, when it stretches to two hours | [format/show-format.md](format/show-format.md) |
+| What Saturday and Sunday each contain, and who sits at the desk | [format/show-format.md](format/show-format.md) |
 | The card every weekend must fill, and the sentences that are forbidden | [format/content-format.md](format/content-format.md) |
 | Blank card | [format/rundown-template.md](format/rundown-template.md) |
 | Every national election of 2026, with the office and how it is chosen | [elections/2026.md](elections/2026.md) |
@@ -25,10 +25,11 @@ Count the Saturdays. That is the number of shows.
 - A weekend with no national vote still airs. It takes one structure lesson, or India, or the United States, or a date that is still only a window.
 - A fifth Saturday is not filler. It is the conditional show: a second round that may not happen, or the bridge into the next month.
 
-## Two clocks
+## Two days
 
-- **90 minutes** is the normal show.
-- **120 minutes** is used when two or more countries vote in the same weekend, or when a second round and another national vote share a Sunday. The rundown says which.
+- **Saturday** is the country, the government, and the parties.
+- **Sunday** is the ballot, the politics of this vote, and the next date.
+- A second country appears on Sunday only when it also votes that weekend.
 
 ## What this book will not do
 

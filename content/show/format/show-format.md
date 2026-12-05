@@ -1,108 +1,60 @@
 # Show format
 
-Democracy This Week is a weekend prime-time talk show. One desk. One hour and a half on a normal Sunday. Two hours when the ballot card is crowded. It is not a news bulletin and it is not a debate with a winner.
+Democracy This Weekend is a Saturday and Sunday desk. Saturday is the country. Sunday is the ballot. Each day is a complete episode. A weekend with no national ballot still airs: Saturday teaches one way a government is chosen, and Sunday says the calendar is empty and names the next confirmed date.
 
-The audience should leave able to answer three questions:
+The audience should leave able to answer five questions:
 
-1. What office was on the ballot, and on what day?
-2. How does that government get chosen — by the public, by a chamber, or by both?
-3. What date is next, and is that date confirmed or only a window?
+1. Which country, and what kind of state is it?
+2. Which office is on the ballot, on what day, and is that day confirmed?
+3. How does that government get chosen?
+4. What kind of party system fills those offices?
+5. What political question is this vote being asked to settle, and what date is next?
 
 ## The desk
 
 | Chair | Job |
 | --- | --- |
-| Host | Opens, keeps the clock, asks the one question of the night, closes. |
-| Ballot correspondent | Dates, offices, terms, and whether the date is confirmed, tentative, preliminary, or still undated. |
-| Structure editor | One lesson about how the office is filled. A comparison with one other country, not a tour of the world. |
+| Host | Opens, keeps the order of the episode, asks the one question of the night, closes. |
+| Ballot correspondent | Dates, offices, terms, and one confidence word: confirmed, tentative, preliminary, undated, indirect, or conditional. |
+| Country editor | The state itself: capital, what the country is made of, who holds the executive, who holds the legislature. |
+| Politics editor | The party system and the argument of this round. Names parties and the offices they hold. Does not name a winner. |
 
-A guest sits in only when they can explain a rule: an electoral commission, a parliamentary clerk, a correspondent who has read the law. A guest does not call a result.
+A guest sits only to explain a rule: an electoral commission, a parliamentary clerk, a correspondent who has read the law. The lower third is country, office, date, and confidence. The only prop is a paper calendar. A day that is not on that calendar is not said as fact.
 
-On screen, the lower third is country, office, date, and confidence. It never carries a predicted winner or a rating.
+## Saturday — the country
 
-The only prop is a paper calendar. If a day is not on that calendar, it is not said as fact.
+| | |
+| --- | --- |
+| What | Where the country is, what kind of state it is, who governs, and how those people reach office. |
+| How | One country. Start from the capital and the constitution now in force. Then the executive, the legislature, the term, and the party system. A second country appears only as a comparison that makes one rule clearer. |
+| Detail | Official name, capital, region, unitary or federal, date of the current constitution, title of the head of government, title of the head of state, number of chambers, length of term, how the office is filled, party threshold, and which parties hold office on a dated source. |
 
-## When it airs
+## Sunday — the ballot
 
-Sunday evening.
+| | |
+| --- | --- |
+| What | The office being filled, the day, how a winner is decided, and the political question of this round. |
+| How | Open on the country, the office, and the day. Read every dated ballot in the next 14 days in one sentence each. Then the rule that finishes the count, the argument this vote is being asked to settle, and the offices that are not on the ballot. A second country appears only if it also votes this weekend. Close on the next date and the country episode in The Architecture of Rule. |
+| Detail | Election date, confidence of that date, office, who votes, term, winning rule, whether a second round is automatic or conditional, parties contesting, what this vote cannot change, and the next confirmed date. |
 
-The production weekend is Saturday–Sunday. In the rundowns that weekend is named by its Saturday.
-
-- A vote on Saturday is live in that show only as **what the day is for**. The host does not read a count.
-- A vote on Sunday is the show day. The first hour is the preview. The second half explains how a result would be produced. It does not invent one.
-- A vote on Monday–Friday is covered on the Sunday after it, as structure, unless the Sunday before was already the preview. Then Sunday after is the desk: what the offices were, still without a winner.
-
-## The 90-minute clock
-
-| Clock | Block | Length | What it is |
-| --- | --- | --- | --- |
-| 0:00 | Open | 4 min | One spoken paragraph. The office, the day, the stake. No adjective about fairness. |
-| 0:04 | On the desk | 8 min | Every dated ballot in the next 14 days, in one sentence each. Tentative dates are said as tentative. |
-| 0:12 | The ballot | 22 min | The main country. Who votes, for which office, for how long, and what happens if nobody clears the rule. |
-| 0:34 | How this government works | 18 min | One mechanism. Parliamentary, presidential, semi-presidential, two-round, staggered chamber, collective presidency, or indirect election. |
-| 0:52 | The other chair | 14 min | A second country that week, or an Indian assembly, or the United States. If the week has only one ballot, this chair is the comparison country. |
-| 1:06 | What we will not say | 8 min | The host reads the bans for this episode: no winner, no score, no second round treated as certain when it is conditional. |
-| 1:14 | Watch next | 8 min | The next weekend, then the next confirmed date in the month. |
-| 1:22 | Close | 8 min | Restate the three questions. Point at the paper calendar. |
-
-## The 120-minute clock
-
-Use this when the rundown says 120. Add the blocks; do not talk faster.
-
-| Clock | Block | Length |
-| --- | --- | --- |
-| 0:00 | Open | 5 min |
-| 0:05 | On the desk | 10 min |
-| 0:15 | The ballot | 25 min |
-| 0:40 | How this government works | 18 min |
-| 0:58 | The other chair | 16 min |
-| 1:14 | Third chair | 14 min |
-| 1:28 | What we will not say | 8 min |
-| 1:36 | The month ahead | 12 min |
-| 1:48 | Watch next | 6 min |
-| 1:54 | Close | 6 min |
-
-The third chair is a real second or third country voting that weekend. It is not a panel of opinions.
+The host does not predict a winner, a seat count, or a fairness score. India state elections and United States state offices stay on this desk. They are not separate countries in The Architecture of Rule.
 
 ## A quiet weekend
 
-An empty week is a valid show. The ballot block becomes “nothing national is on the calendar these 14 days,” and the structure block carries the hour. The host says the empty week out loud so the audience does not think the desk forgot a country.
+Saturday takes one mechanism: why a parliament can dismiss a government, why some presidents need a majority, why a chamber is elected in pieces, why a referendum does not choose a prime minister, or why “by the end of the year” is not a polling day. Sunday says out loud that nothing national is on the calendar, then names the next confirmed date. The same mechanism is not taught two weekends running.
 
-Quiet weekends rotate. Do not repeat the same lesson two Sundays running.
+## What the site publishes
 
-1. Why a parliament can dismiss a government and a president cannot.
-2. Why some presidents need a majority and some need only to finish first.
-3. Why a senate is elected in pieces.
-4. Why a referendum does not choose a prime minister.
-5. Why a date that says “by the end of the year” is not a polling day.
-6. India: an assembly is a state government, not the Union government.
-7. The United States: a midterm does not elect the president.
+The site brief is cut from both days, in this order:
 
-## A fifth weekend
-
-January, May, August, and October 2026 have five Saturdays. January, May, July, and October 2027 do too.
-
-The fifth show is one of these, and the rundown says which:
-
-- The vote that falls on that Saturday or Sunday.
-- A conditional second round, with two written opens.
-- The bridge: the first preview of next month’s main ballot.
-
-## How the four website headings sit inside the hour
-
-The short brief on the site uses four headings. The show speaks all four, then stays on the air.
-
-| Site heading | Show block |
+| Site heading | Taken from |
 | --- | --- |
-| Open | Open |
-| On the ballot | On the desk, then The ballot |
-| How this government works | How this government works |
-| Watch next | Watch next |
+| Open | Saturday open, then the Sunday day |
+| The country | Saturday |
+| On the ballot | Sunday’s 14-day list, then the office |
+| How this government works | Saturday |
+| Parties | Saturday |
+| The politics of this vote | Sunday |
+| Watch next | Sunday, including the Architecture of Rule episode |
 
-The extra blocks — the other chair, what we will not say, the month ahead — are what make it a 90-minute talk show rather than a four-minute read.
-
-## Tape and live
-
-The structure lesson can be taped in the week. The open, the desk, and watch next are live, because a commission can move a date between Tuesday and Sunday.
-
-If a date moves after the rundown was locked, the host says the old date, the new date, and who announced the change. The structure lesson stays. The offices rarely change when a day moves.
+A brief already published with the older four headings stays valid. New briefs use these seven.
