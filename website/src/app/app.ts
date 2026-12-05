@@ -2,10 +2,11 @@ import { Component, inject, signal } from '@angular/core';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { DeskService } from './desk.service';
 import { formatWeekday, todayISO } from './format';
+import { SiteTabs } from './site-tabs';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, RouterLinkActive],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, SiteTabs],
   templateUrl: './app.html',
 })
 export class App {

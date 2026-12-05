@@ -1,0 +1,122 @@
+<div class="site-index-backdrop" [hidden]="!open()" [class.is-open]="open()" (click)="close()"></div>
+
+<div
+  class="site-index-sheet"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="site-index-title"
+  [hidden]="!open()"
+  [class.is-open]="open()"
+>
+  <div class="site-index-grabber" aria-hidden="true"></div>
+  <div class="site-index-head">
+    <div>
+      <p class="site-index-kicker">Democracy This Week</p>
+      <h2 id="site-index-title">Site index</h2>
+    </div>
+    <button class="site-index-close" type="button" (click)="close()">Close</button>
+  </div>
+
+  @if (headings().length) {
+    <div class="site-index-block">
+      <p class="site-index-label">On this page</p>
+      <ul class="page-index-list">
+        @for (heading of headings(); track heading.id) {
+          <li>
+            <button type="button" [class.is-nested]="heading.nested" (click)="jump(heading.id)">
+              {{ heading.text }}
+            </button>
+          </li>
+        }
+      </ul>
+    </div>
+  }
+
+  <div class="site-index-block">
+    <p class="site-index-label">Sections</p>
+    <ul class="guide-index-list">
+      <li><a routerLink="/" (click)="close()"><span>This week</span><small>The current desk</small></a></li>
+      <li><a routerLink="/calendar" (click)="close()"><span>Calendar</span><small>Dated elections</small></a></li>
+      <li><a routerLink="/countries" (click)="close()"><span>Countries</span><small>How government is chosen</small></a></li>
+      <li><a routerLink="/episodes" (click)="close()"><span>Episodes</span><small>Weekend briefs</small></a></li>
+    </ul>
+  </div>
+
+  @if (episodes().length) {
+    <div class="site-index-block">
+      <p class="site-index-label">Episodes</p>
+      <ul class="guide-index-list">
+        @for (episode of episodes(); track episode.slug) {
+          <li>
+            <a [routerLink]="['/episodes', episode.slug]" (click)="close()">
+              <span>{{ episode.title }}</span>
+              <small>{{ weekLabel(episode.week) }}</small>
+            </a>
+          </li>
+        }
+      </ul>
+    </div>
+  }
+
+  @if (structures().length) {
+    <div class="site-index-block">
+      <p class="site-index-label">How government works</p>
+      <ul class="guide-index-list">
+        @for (structure of structures(); track structure.slug) {
+          <li>
+            <a [routerLink]="['/structures', structure.slug]" (click)="close()">
+              <span>{{ structure.title }}</span>
+              <small>Structure lesson</small>
+            </a>
+          </li>
+        }
+      </ul>
+    </div>
+  }
+
+  @if (countries().length) {
+    <div class="site-index-block">
+      <p class="site-index-label">Countries</p>
+      <ul class="guide-index-list">
+        @for (country of countries(); track country.id) {
+          <li>
+            <a [routerLink]="['/countries', country.id]" (click)="close()">
+              <span>{{ country.name }}</span>
+              <small>{{ country.systemLabel }}</small>
+            </a>
+          </li>
+        }
+      </ul>
+    </div>
+  }
+</div>
+
+<nav class="site-tabs" aria-label="Primary">
+  <a routerLink="/" routerLinkActive="is-active" [routerLinkActiveOptions]="{ exact: true }" class="site-tab">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1z" /></svg>
+    <span>Week</span>
+  </a>
+  <a routerLink="/calendar" routerLinkActive="is-active" class="site-tab">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h2v2h6V3h2v2h3v16H4V5h3zm-1 6v10h12V9z" /></svg>
+    <span>Calendar</span>
+  </a>
+  <a routerLink="/countries" routerLinkActive="is-active" class="site-tab">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v6H4zm9 0h7v6h-7zM4 13h7v6H4zm9 0h7v6h-7z" /></svg>
+    <span>Countries</span>
+  </a>
+  <a routerLink="/episodes" routerLinkActive="is-active" class="site-tab">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v2H5zm0 7h14v2H5zm0 7h10v2H5z" /></svg>
+    <span>Episodes</span>
+  </a>
+  <button
+    class="site-tab"
+    type="button"
+    [class.is-active]="open()"
+    [attr.aria-expanded]="open()"
+    aria-controls="site-index-title"
+    (click)="toggle()"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h10v2H4z" /></svg>
+    <span>Index</span>
+  </button>
+</nav>

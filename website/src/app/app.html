@@ -5,7 +5,7 @@
       <p>{{ today }}</p>
     </div>
     <p class="masthead"><a routerLink="/">Democracy This Week</a></p>
-    <nav class="nav no-print" aria-label="Sections">
+    <nav class="nav desktop-nav no-print" aria-label="Sections">
       <ul>
         <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">This week</a></li>
         <li><a routerLink="/calendar" routerLinkActive="active">Calendar</a></li>
@@ -33,3 +33,5 @@
     <p class="signoff">Democracy This Week</p>
   </div>
 </footer>
+
+<app-site-tabs />
